@@ -1,0 +1,79 @@
+name: Rebuild & Deploy Wedding Posters
+
+on:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "poster-data.js"
+      - "js/**"
+      - "css/**"
+      - "assets/**"
+      - "*.html"
+      - "scripts/**"
+      - ".github/workflows/export-posters.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python packages & Chromium
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r scripts/requirements.txt
+          playwright install --with-deps chromium
+
+      - name: Render all 32 poster JPGs
+        run: python scripts/export_posters.py
+
+      - name: Commit & push updated JPGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exports/*.jpg Gaurav-Dnyaneshwari-Invitation-*.jpg
+          if git diff --staged --quiet; then
+            echo "No JPG changes to commit."
+          else
+            git commit -m "chore: rebuild poster JPGs [skip ci]"
+            git push
+          fi
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

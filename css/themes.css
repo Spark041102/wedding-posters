@@ -1,0 +1,1516 @@
+/* ==========================================================================
+   6 Distinct Royal Wedding Invitation Themes (Extensions over poster.css)
+   ========================================================================== */
+
+/* Shared helper for custom artwork frame layers */
+.theme-art-bg,
+.theme-art-top,
+.theme-art-bottom,
+.theme-art-sides,
+.theme-art-corners {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   THEME 1: Kailash Rose-Jasmine Arch (theme-kailash-arch)
+   -------------------------------------------------------------------------- */
+.poster-canvas.theme-kailash-arch {
+  background-color: #EBF5FC;
+  background-image: url('../assets/themes/kailash-sky.jpg');
+  background-size: cover;
+  background-position: center top;
+  padding: 94px 46px 68px 46px;
+}
+
+.theme-kailash-arch .diya-wrap {
+  display: none;
+}
+
+.poster-canvas.theme-kailash-arch::before {
+  background: linear-gradient(180deg, rgba(232, 245, 255, 0.12) 0%, rgba(255, 255, 255, 0.28) 38%, rgba(255, 250, 253, 0.36) 100%);
+}
+
+.theme-kailash-arch .kailash-arch-frame {
+  position: absolute;
+  inset: 10px;
+  background-image: url('../assets/themes/kailash-arch-clean.png');
+  background-size: 100% 100%;
+  background-position: center;
+  opacity: 0.98;
+  z-index: 1;
+}
+
+.theme-kailash-arch .kailash-shiva-aura {
+  position: absolute;
+  top: 66px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 310px;
+  height: 255px;
+  background-image: url('../assets/themes/kailash-couple.jpg');
+  background-size: cover;
+  background-position: center 44%;
+  border-radius: 50% 50% 42% 42%;
+  opacity: 0.24;
+  mask-image: radial-gradient(ellipse at 50% 48%, black 22%, rgba(0, 0, 0, 0.45) 56%, transparent 78%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 48%, black 22%, rgba(0, 0, 0, 0.45) 56%, transparent 78%);
+  z-index: 1;
+}
+
+.theme-kailash-arch .hero-block {
+  background: radial-gradient(ellipse at 50% 52%, rgba(255, 255, 255, 0.42) 0%, rgba(235, 247, 255, 0.16) 58%, transparent 80%);
+  border-radius: 24px;
+  padding-top: 2px;
+}
+
+.theme-kailash-arch .shloka-line,
+.theme-kailash-arch .title-eyebrow,
+.theme-kailash-arch .title-script,
+.theme-kailash-arch .title-sub,
+.theme-kailash-arch .person-name,
+.theme-kailash-arch .person-parents,
+.theme-kailash-arch .couple-and {
+  text-shadow: 0 1px 10px rgba(255, 255, 255, 0.96), 0 0 18px rgba(232, 246, 255, 0.92);
+}
+
+.theme-kailash-arch .person-parents {
+  color: #3D2630;
+}
+
+.theme-kailash-arch .shloka-line {
+  font-size: 0.98rem;
+  margin-bottom: 4px;
+}
+
+.theme-kailash-arch .title-script {
+  font-size: 2.75rem;
+}
+
+html[lang="mr"] .theme-kailash-arch .title-script {
+  font-size: 2.2rem;
+}
+
+.theme-kailash-arch .person-name {
+  font-size: 1.28rem;
+}
+
+html[lang="mr"] .theme-kailash-arch .person-name {
+  font-size: 1.48rem;
+}
+
+.theme-kailash-arch .person-parents {
+  font-size: 0.84rem;
+}
+
+.theme-kailash-arch .gold-divider {
+  margin: 4px auto;
+}
+
+.theme-kailash-arch .itinerary-heading {
+  font-size: 0.88rem;
+}
+
+.theme-kailash-arch .itinerary-divider {
+  margin: 0 auto 6px auto;
+}
+
+.theme-kailash-arch .events-grid {
+  gap: 8px;
+}
+
+.theme-kailash-arch .event-tile {
+  padding: 6px 8px;
+}
+
+.theme-kailash-arch .event-title {
+  font-size: 1.6rem;
+}
+
+html[lang="mr"] .theme-kailash-arch .event-title {
+  font-size: 1.42rem;
+}
+
+.theme-kailash-arch .contacts-panel {
+  padding: 6px 10px;
+  margin-bottom: 4px;
+}
+
+.theme-kailash-arch .blessing-line {
+  font-size: 0.86rem;
+  margin-bottom: 4px;
+}
+
+.theme-kailash-arch .shloka-line,
+.theme-kailash-arch .title-script,
+.theme-kailash-arch .person-name,
+.theme-kailash-arch .itinerary-heading,
+.theme-kailash-arch .event-title,
+.theme-kailash-arch .event-venue,
+.theme-kailash-arch .blessing-line,
+.theme-kailash-arch .contact-person,
+.theme-kailash-arch .hashtag-line {
+  color: #7A1830;
+}
+
+.theme-kailash-arch .event-tile {
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(200, 155, 60, 0.55);
+}
+
+.theme-kailash-arch .event-tile.highlight {
+  padding: 8px 12px;
+  background: linear-gradient(145deg, rgba(255, 251, 254, 0.88) 0%, rgba(242, 248, 255, 0.86) 100%);
+  border: 1.5px solid #C89B3C;
+}
+
+.theme-kailash-arch .contacts-panel {
+  background: rgba(255, 255, 255, 0.82);
+}
+
+.theme-kailash-arch .contact-phone {
+  background: linear-gradient(145deg, #7A1830 0%, #520D1F 100%);
+}
+
+/* --------------------------------------------------------------------------
+   THEME 2: Shiv & Shakti Golden Sunrise (theme-shiv-sunrise)
+   -------------------------------------------------------------------------- */
+.poster-canvas.theme-shiv-sunrise {
+  background: linear-gradient(180deg, #FDF6E9 0%, #FBF0DC 52%, #F6E4C5 100%);
+  padding: 26px 30px 26px 30px;
+}
+
+.poster-canvas.theme-shiv-sunrise::before {
+  background: radial-gradient(circle at 50% 42%, rgba(255, 250, 238, 0.42) 0%, rgba(250, 232, 198, 0.24) 100%);
+}
+
+.theme-shiv-sunrise .sunrise-top-art {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 410px;
+  background-image: url('../assets/themes/shiv-portrait.jpg');
+  background-size: cover;
+  background-position: center 10%;
+  opacity: 0.44;
+  mask-image: linear-gradient(to bottom, black 56%, rgba(0, 0, 0, 0.68) 78%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 56%, rgba(0, 0, 0, 0.68) 78%, transparent 100%);
+  z-index: 1;
+}
+
+.theme-shiv-sunrise .sunrise-bottom-art {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 500px;
+  background-image: url('../assets/themes/shiv-sunrise.jpg');
+  background-size: cover;
+  background-position: center 76%;
+  opacity: 0.56;
+  mask-image: linear-gradient(to top, black 54%, rgba(0, 0, 0, 0.72) 80%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to top, black 54%, rgba(0, 0, 0, 0.72) 80%, transparent 100%);
+  z-index: 1;
+}
+
+.theme-shiv-sunrise .frame-border-outer {
+  inset: 12px;
+  border: 2px solid rgba(196, 138, 42, 0.72);
+}
+
+.theme-shiv-sunrise .frame-border-outer::after {
+  inset: 5px;
+  border: 1px solid rgba(196, 138, 42, 0.42);
+}
+
+.theme-shiv-sunrise .title-eyebrow,
+.theme-shiv-sunrise .title-sub,
+.theme-shiv-sunrise .event-date,
+.theme-shiv-sunrise .contacts-heading {
+  color: #9C6214;
+}
+
+.theme-shiv-sunrise .shloka-line,
+.theme-shiv-sunrise .title-eyebrow,
+.theme-shiv-sunrise .title-script,
+.theme-shiv-sunrise .title-sub,
+.theme-shiv-sunrise .person-name,
+.theme-shiv-sunrise .person-parents,
+.theme-shiv-sunrise .couple-and,
+.theme-shiv-sunrise .itinerary-heading,
+.theme-shiv-sunrise .blessing-line,
+.theme-shiv-sunrise .hashtag-line {
+  text-shadow: 0 1px 10px rgba(255, 251, 242, 0.96), 0 0 18px rgba(255, 248, 232, 0.92);
+}
+
+.theme-shiv-sunrise .person-parents {
+  color: #3D2824;
+  font-weight: 600;
+}
+
+html[lang="mr"] .theme-shiv-sunrise .person-parents {
+  font-weight: 400;
+}
+
+.theme-shiv-sunrise .shloka-line,
+.theme-shiv-sunrise .title-script,
+.theme-shiv-sunrise .person-name,
+.theme-shiv-sunrise .itinerary-heading,
+.theme-shiv-sunrise .event-title,
+.theme-shiv-sunrise .event-venue,
+.theme-shiv-sunrise .blessing-line,
+.theme-shiv-sunrise .contact-person,
+.theme-shiv-sunrise .hashtag-line {
+  color: #6B0F23;
+}
+
+.theme-shiv-sunrise .event-tile {
+  background: rgba(255, 251, 242, 0.85);
+  border-color: rgba(204, 146, 50, 0.62);
+}
+
+.theme-shiv-sunrise .event-tile.highlight {
+  background: linear-gradient(145deg, rgba(255, 248, 228, 0.9) 0%, rgba(252, 236, 202, 0.88) 100%);
+  border: 1.5px solid #C88A24;
+}
+
+.theme-shiv-sunrise .contacts-panel {
+  background: rgba(255, 251, 242, 0.88);
+  border-color: rgba(204, 146, 50, 0.62);
+}
+
+.theme-shiv-sunrise .contact-phone {
+  background: linear-gradient(145deg, #6B0F23 0%, #480917 100%);
+}
+
+/* --------------------------------------------------------------------------
+   THEME 3: Royal Udaipur Daylight Palace (theme-udaipur-day)
+   -------------------------------------------------------------------------- */
+.poster-canvas.theme-udaipur-day {
+  background: #FBF4E6;
+  padding: 86px 42px 34px 42px;
+}
+
+.poster-canvas.theme-udaipur-day::before {
+  background: radial-gradient(circle at 50% 45%, rgba(253, 248, 236, 0.84) 0%, rgba(250, 240, 222, 0.72) 100%);
+  z-index: 1;
+}
+
+.theme-udaipur-day .palace-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('../assets/themes/palace-day.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.26;
+  z-index: 0;
+}
+
+.theme-udaipur-day .udaipur-pillars {
+  position: absolute;
+  inset: 14px 4px 18px 4px;
+  background-image: url('../assets/themes/pillars.png');
+  background-size: 100% 100%;
+  opacity: 0.96;
+  z-index: 2;
+}
+
+.theme-udaipur-day .udaipur-toran {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 360px;
+  background-image: url('../assets/themes/jharokha-top.png');
+  background-size: 100% auto;
+  background-position: top center;
+  background-repeat: no-repeat;
+  mask-image: linear-gradient(to bottom, black 91%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 91%, transparent 100%);
+  z-index: 3;
+}
+
+.theme-udaipur-day .udaipur-jali {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  background-image: url('../assets/themes/jali-bottom.png');
+  background-size: 100% 100%;
+  opacity: 0.88;
+  z-index: 2;
+}
+
+.theme-udaipur-day .peacock {
+  position: absolute;
+  bottom: 10px;
+  width: 64px;
+  height: auto;
+  z-index: 3;
+  opacity: 0.94;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.2));
+}
+
+.theme-udaipur-day .peacock-l { left: 10px; }
+.theme-udaipur-day .peacock-r { right: 10px; }
+
+.theme-udaipur-day .title-script {
+  font-size: 2.9rem;
+}
+
+html[lang="mr"] .theme-udaipur-day .title-script {
+  font-size: 2.35rem;
+}
+
+.theme-udaipur-day .person-name {
+  font-size: 1.32rem;
+}
+
+html[lang="mr"] .theme-udaipur-day .person-name {
+  font-size: 1.56rem;
+}
+
+.theme-udaipur-day .gold-divider {
+  margin: 5px auto;
+}
+
+.theme-udaipur-day .itinerary-divider {
+  margin: 0 auto 7px auto;
+}
+
+.theme-udaipur-day .event-tile {
+  padding: 7px 8px;
+  background: rgba(255, 253, 247, 0.94);
+}
+
+.theme-udaipur-day .event-tile.highlight {
+  padding: 9px 12px;
+}
+
+.theme-udaipur-day .event-title {
+  font-size: 1.72rem;
+}
+
+html[lang="mr"] .theme-udaipur-day .event-title {
+  font-size: 1.5rem;
+}
+
+.theme-udaipur-day .contacts-panel {
+  margin-bottom: 4px;
+  padding: 7px 10px;
+  background: rgba(255, 253, 247, 0.95);
+}
+
+.theme-udaipur-day .blessing-line {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+/* --------------------------------------------------------------------------
+   THEME 4: Midnight Royal Palace & Gold (theme-midnight-palace)
+   -------------------------------------------------------------------------- */
+.poster-canvas.theme-midnight-palace {
+  background: #0D1026;
+  color: #F9F0DF;
+  padding: 26px 30px 26px 30px;
+}
+
+.poster-canvas.theme-midnight-palace::before {
+  background: radial-gradient(circle at 50% 42%, rgba(18, 22, 52, 0.62) 0%, rgba(9, 11, 28, 0.82) 100%);
+}
+
+.theme-midnight-palace .midnight-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('../assets/themes/palace-night.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.45;
+  z-index: 0;
+}
+
+.theme-midnight-palace .midnight-garba {
+  position: absolute;
+  bottom: -14px;
+  right: -12px;
+  width: 112px;
+  opacity: 0.35;
+  z-index: 1;
+}
+
+.theme-midnight-palace .midnight-garba-left {
+  position: absolute;
+  bottom: -14px;
+  left: -12px;
+  width: 112px;
+  opacity: 0.35;
+  transform: scaleX(-1);
+  z-index: 1;
+}
+
+.theme-midnight-palace .frame-border-outer {
+  border-color: rgba(212, 175, 55, 0.72);
+}
+
+.theme-midnight-palace .frame-border-outer::after {
+  border-color: rgba(212, 175, 55, 0.42);
+}
+
+.theme-midnight-palace .shloka-line,
+.theme-midnight-palace .title-script,
+.theme-midnight-palace .person-name,
+.theme-midnight-palace .itinerary-heading,
+.theme-midnight-palace .event-title,
+.theme-midnight-palace .event-venue,
+.theme-midnight-palace .contact-person,
+.theme-midnight-palace .hashtag-line {
+  color: #F7DA82;
+}
+
+.theme-midnight-palace .title-eyebrow,
+.theme-midnight-palace .title-sub,
+.theme-midnight-palace .couple-and,
+.theme-midnight-palace .event-date,
+.theme-midnight-palace .contacts-heading {
+  color: #DFBE66;
+}
+
+.theme-midnight-palace .person-parents,
+.theme-midnight-palace .event-address,
+.theme-midnight-palace .blessing-line {
+  color: #EDE4D3;
+}
+
+.theme-midnight-palace .event-tile {
+  background: rgba(18, 22, 48, 0.84);
+  border: 1px solid rgba(212, 175, 55, 0.48);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.42);
+}
+
+.theme-midnight-palace .event-tile.highlight {
+  background: linear-gradient(145deg, rgba(64, 20, 36, 0.90) 0%, rgba(36, 15, 32, 0.92) 100%);
+  border: 1.5px solid #F0C75E;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), 0 0 14px rgba(212, 175, 55, 0.25);
+}
+
+.theme-midnight-palace .event-time {
+  background: rgba(212, 175, 55, 0.16);
+  color: #FFE79C;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.theme-midnight-palace .contacts-panel {
+  background: rgba(18, 22, 48, 0.86);
+  border-color: rgba(212, 175, 55, 0.52);
+}
+
+.theme-midnight-palace .contact-phone {
+  background: linear-gradient(145deg, #D4AF37 0%, #A9821E 100%);
+  color: #1A1214;
+  border-color: #FFE79C;
+}
+
+.theme-midnight-palace .tel-icon {
+  color: #14532D;
+}
+
+/* --------------------------------------------------------------------------
+   THEME 5: Traditional Maharashtrian Paithani Antarpat (theme-paithani-antarpat)
+   -------------------------------------------------------------------------- */
+.poster-canvas.theme-paithani-antarpat {
+  background-color: #7D111D;
+  background-image: url('../assets/themes/antarpat-peacock.webp');
+  background-size: 100% 100%;
+  background-position: center;
+  padding: 36px 52px 46px 52px;
+}
+
+.poster-canvas.theme-paithani-antarpat::before {
+  display: none;
+}
+
+.theme-paithani-antarpat .paithani-inner-card {
+  position: absolute;
+  inset: 22px 42px 34px 42px;
+  background: linear-gradient(180deg, rgba(254, 250, 241, 0.96) 0%, rgba(251, 242, 224, 0.95) 100%);
+  border: 2px solid #D4AF37;
+  border-radius: 14px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45), inset 0 0 0 4px rgba(212, 175, 55, 0.22);
+  z-index: 1;
+}
+
+.theme-paithani-antarpat .shloka-line,
+.theme-paithani-antarpat .title-script,
+.theme-paithani-antarpat .person-name,
+.theme-paithani-antarpat .itinerary-heading,
+.theme-paithani-antarpat .event-title,
+.theme-paithani-antarpat .event-venue,
+.theme-paithani-antarpat .blessing-line,
+.theme-paithani-antarpat .contact-person,
+.theme-paithani-antarpat .hashtag-line {
+  color: #80101D;
+}
+
+.theme-paithani-antarpat .title-script {
+  font-size: 3.1rem;
+}
+
+html[lang="mr"] .theme-paithani-antarpat .title-script {
+  font-size: 2.55rem;
+}
+
+.theme-paithani-antarpat .person-name {
+  font-size: 1.38rem;
+}
+
+html[lang="mr"] .theme-paithani-antarpat .person-name {
+  font-size: 1.62rem;
+}
+
+.theme-paithani-antarpat .person-parents {
+  font-size: 0.88rem;
+}
+
+.theme-paithani-antarpat .event-tile {
+  padding: 8px 7px;
+  background: rgba(255, 253, 248, 0.95);
+  border-color: rgba(197, 152, 54, 0.55);
+}
+
+.theme-paithani-antarpat .event-tile.highlight {
+  padding: 9px 12px;
+  background: linear-gradient(145deg, #FFF7DE 0%, #FAE7BE 100%);
+  border: 1.5px solid #C89624;
+}
+
+.theme-paithani-antarpat .event-title {
+  font-size: 1.72rem;
+}
+
+html[lang="mr"] .theme-paithani-antarpat .event-title {
+  font-size: 1.5rem;
+}
+
+.theme-paithani-antarpat .contacts-panel {
+  padding: 7px 10px;
+  margin-bottom: 4px;
+}
+
+.theme-paithani-antarpat .contact-phone {
+  background: linear-gradient(145deg, #80101D 0%, #580912 100%);
+}
+
+/* --------------------------------------------------------------------------
+   THEME 6: Misty Himalayan Emerald & Ivory (theme-himalayan-emerald)
+   -------------------------------------------------------------------------- */
+.poster-canvas.theme-himalayan-emerald {
+  background-color: #F4F7F4;
+  background-image: url('../assets/themes/linen-paper.jpg');
+  background-size: 340px auto;
+  padding: 26px 28px 28px 28px;
+}
+
+.poster-canvas.theme-himalayan-emerald::before {
+  background: radial-gradient(circle at 50% 42%, rgba(249, 252, 249, 0.28) 0%, rgba(235, 245, 238, 0.16) 100%);
+}
+
+.theme-himalayan-emerald .emerald-balcony {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 380px;
+  background-image: url('../assets/themes/misty-balcony.jpg');
+  background-size: 112% auto;
+  background-position: left bottom;
+  background-repeat: no-repeat;
+  opacity: 0.96;
+  mask-image: linear-gradient(to top, black 66%, rgba(0, 0, 0, 0.78) 85%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to top, black 66%, rgba(0, 0, 0, 0.78) 85%, transparent 100%);
+  z-index: 1;
+}
+
+.theme-himalayan-emerald .emerald-top-arch {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 315px;
+  background-image: url('../assets/themes/misty-balcony.jpg');
+  background-size: 155% auto;
+  background-position: 56% 4%;
+  background-repeat: no-repeat;
+  opacity: 0.62;
+  mask-image: linear-gradient(to bottom, black 30%, rgba(0, 0, 0, 0.45) 62%, transparent 98%);
+  -webkit-mask-image: linear-gradient(to bottom, black 30%, rgba(0, 0, 0, 0.45) 62%, transparent 98%);
+  z-index: 1;
+}
+
+.theme-himalayan-emerald .frame-border-outer {
+  border: 1.5px solid rgba(30, 82, 62, 0.45);
+}
+
+.theme-himalayan-emerald .frame-border-outer::after {
+  border: 1px dashed rgba(184, 139, 50, 0.55);
+}
+
+.theme-himalayan-emerald .shloka-line,
+.theme-himalayan-emerald .title-eyebrow,
+.theme-himalayan-emerald .title-script,
+.theme-himalayan-emerald .title-sub,
+.theme-himalayan-emerald .person-name,
+.theme-himalayan-emerald .person-parents,
+.theme-himalayan-emerald .couple-and,
+.theme-himalayan-emerald .itinerary-heading,
+.theme-himalayan-emerald .blessing-line,
+.theme-himalayan-emerald .hashtag-line {
+  text-shadow: 0 1px 10px rgba(250, 253, 250, 0.96), 0 0 18px rgba(246, 251, 247, 0.92);
+}
+
+.theme-himalayan-emerald .person-parents {
+  color: #31483E;
+  font-weight: 600;
+}
+
+html[lang="mr"] .theme-himalayan-emerald .person-parents {
+  font-weight: 400;
+}
+
+.theme-himalayan-emerald .shloka-line,
+.theme-himalayan-emerald .title-script,
+.theme-himalayan-emerald .person-name,
+.theme-himalayan-emerald .itinerary-heading,
+.theme-himalayan-emerald .event-title,
+.theme-himalayan-emerald .event-venue,
+.theme-himalayan-emerald .blessing-line,
+.theme-himalayan-emerald .contact-person,
+.theme-himalayan-emerald .hashtag-line {
+  color: #164737;
+}
+
+.theme-himalayan-emerald .title-eyebrow,
+.theme-himalayan-emerald .title-sub,
+.theme-himalayan-emerald .couple-and,
+.theme-himalayan-emerald .event-date,
+.theme-himalayan-emerald .contacts-heading,
+.theme-himalayan-emerald .gold-divider .diamond {
+  color: #9C7222;
+}
+
+.theme-himalayan-emerald .gold-divider .line {
+  background: linear-gradient(90deg, transparent, #B88B32, transparent);
+}
+
+.theme-himalayan-emerald .event-tile {
+  background: rgba(255, 255, 255, 0.84);
+  border-color: rgba(30, 82, 62, 0.36);
+}
+
+.theme-himalayan-emerald .event-tile.highlight {
+  background: linear-gradient(145deg, rgba(240, 248, 243, 0.88) 0%, rgba(226, 241, 232, 0.86) 100%);
+  border: 1.5px solid #B88B32;
+}
+
+.theme-himalayan-emerald .event-time {
+  background: rgba(22, 71, 55, 0.08);
+  color: #164737;
+}
+
+.theme-himalayan-emerald .contacts-panel {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: rgba(30, 82, 62, 0.38);
+}
+
+.theme-himalayan-emerald .contact-phone {
+  background: linear-gradient(145deg, #164737 0%, #0D2F24 100%);
+  border-color: #B88B32;
+}
+
+/* --------------------------------------------------------------------------
+   THEME 7: Traditional Marathi Lagnapatrika (theme-marathi-patrika)
+   -------------------------------------------------------------------------- */
+.poster-canvas.theme-marathi-patrika {
+  width: 540px;
+  height: 960px;
+  padding: 0;
+  background-color: #5C0A18;
+  background-image: url('../assets/themes/lagnapatrika-frame.jpg');
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: block;
+}
+
+.poster-canvas.theme-marathi-patrika::before {
+  display: none;
+}
+
+.theme-marathi-patrika .patrika-banner-badge {
+  position: absolute;
+  left: 9.2%;
+  width: 22.2%;
+  top: 1.6%;
+  height: 9.4%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  z-index: 3;
+  color: #FFE9A3;
+  text-shadow: 0 1px 5px rgba(28, 3, 8, 0.9);
+  font-family: 'Rozha One', 'Noto Serif Devanagari', Georgia, serif;
+  font-size: 1.48rem;
+  font-weight: 400;
+  line-height: 1.06;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-banner-badge {
+  font-family: 'Cinzel Decorative', Georgia, serif;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.35;
+  gap: 2px;
+}
+
+.theme-marathi-patrika .patrika-scroll-body {
+  position: absolute;
+  top: 204px;
+  bottom: 168px;
+  left: 68px;
+  right: 68px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  z-index: 3;
+}
+
+.theme-marathi-patrika .patrika-invocations {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  max-width: 248px;
+}
+
+.theme-marathi-patrika .patrika-shloka {
+  font-family: 'Noto Serif Devanagari', Georgia, serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #5A121D;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-shloka {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.theme-marathi-patrika .patrika-krupa {
+  font-family: 'Noto Sans Devanagari', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #3D1A18;
+  line-height: 1.3;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-krupa {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 0.86rem;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.theme-marathi-patrika .patrika-couple-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+}
+
+.theme-marathi-patrika .patrika-person {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.theme-marathi-patrika .patrika-name-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 6px;
+  line-height: 1.15;
+}
+
+.theme-marathi-patrika .patrika-hon {
+  font-family: 'Noto Serif Devanagari', Georgia, serif;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #4A1920;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-hon {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 0.96rem;
+  font-weight: 600;
+}
+
+.theme-marathi-patrika .patrika-person-name {
+  font-family: 'Amita', 'Noto Serif Devanagari', cursive;
+  font-size: 1.95rem;
+  font-weight: 700;
+  color: #A1121F;
+  line-height: 1.2;
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.7);
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-person-name {
+  font-family: 'Cinzel Decorative', Georgia, serif;
+  font-size: 1.48rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.theme-marathi-patrika .patrika-parents-line {
+  font-family: 'Noto Sans Devanagari', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: #3B201E;
+  line-height: 1.35;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-parents-line {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  max-width: 344px;
+}
+
+.theme-marathi-patrika .patrika-conjunction {
+  font-family: 'Noto Serif Devanagari', Georgia, serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #B4781E;
+  margin: 1px 0;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-conjunction {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 0.94rem;
+}
+
+.theme-marathi-patrika .patrika-wedding-heading {
+  font-family: 'Amita', 'Rozha One', cursive;
+  font-size: 1.68rem;
+  font-weight: 700;
+  color: #8F1020;
+  line-height: 1.25;
+  margin: 2px 0;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-wedding-heading {
+  font-family: 'Cinzel Decorative', Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+}
+
+.theme-marathi-patrika .patrika-muhurat {
+  font-family: 'Noto Sans Devanagari', sans-serif;
+  font-size: 0.64rem;
+  font-weight: 500;
+  color: #2B1A19;
+  line-height: 1.52;
+  max-width: 280px;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-muhurat {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.42;
+  max-width: 290px;
+}
+
+.theme-marathi-patrika .patrika-muhurat strong {
+  color: #6B0E1D;
+  font-weight: 600;
+}
+
+.theme-marathi-patrika .patrika-hosts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  max-width: 286px;
+}
+
+.theme-marathi-patrika .patrika-section-tag {
+  font-family: 'Noto Serif Devanagari', Georgia, serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #9A1C28;
+  margin-bottom: 1px;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-section-tag {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.theme-marathi-patrika .patrika-host-item {
+  font-family: 'Noto Sans Devanagari', sans-serif;
+  font-size: 0.71rem;
+  font-weight: 500;
+  color: #261616;
+  line-height: 1.38;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-host-item {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.64rem;
+  font-weight: 600;
+}
+
+.theme-marathi-patrika .patrika-tel {
+  color: #5A121D;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.theme-marathi-patrika .patrika-family-highlight {
+  font-family: 'Rozha One', 'Noto Serif Devanagari', serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: #A1121F;
+  margin-top: 2px;
+  line-height: 1.25;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-family-highlight {
+  font-family: 'Cinzel Decorative', Georgia, serif;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin-top: 3px;
+}
+
+.theme-marathi-patrika .patrika-prewedding {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  max-width: 238px;
+}
+
+.theme-marathi-patrika .patrika-prewedding-line {
+  font-family: 'Noto Sans Devanagari', sans-serif;
+  font-size: 0.67rem;
+  font-weight: 500;
+  color: #261616;
+  line-height: 1.38;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-prewedding-line {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.61rem;
+  font-weight: 600;
+}
+
+.theme-marathi-patrika .patrika-venue-cartouche {
+  position: absolute;
+  left: 41.3%;
+  width: 30.1%;
+  top: 85.4%;
+  height: 9.6%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  text-align: center;
+  z-index: 3;
+}
+
+.theme-marathi-patrika .patrika-venue-label {
+  font-family: 'Noto Sans Devanagari', sans-serif;
+  font-size: 0.56rem;
+  font-weight: 500;
+  color: #FFE48A;
+  line-height: 1.1;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-venue-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.52rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.theme-marathi-patrika .patrika-venue-name {
+  font-family: 'Rozha One', 'Noto Serif Devanagari', serif;
+  font-size: 1.24rem;
+  font-weight: 400;
+  color: #FFF8E6;
+  line-height: 1.12;
+  text-shadow: 0 1px 4px rgba(25, 2, 8, 0.85);
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-venue-name {
+  font-family: 'Cinzel Decorative', Georgia, serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.theme-marathi-patrika .patrika-venue-loc {
+  font-family: 'Noto Sans Devanagari', sans-serif;
+  font-size: 0.56rem;
+  font-weight: 400;
+  color: #FFEEC4;
+  line-height: 1.28;
+}
+
+html[lang="en"] .theme-marathi-patrika .patrika-venue-loc {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.52rem;
+  font-weight: 500;
+}
+
+/* --------------------------------------------------------------------------
+   TWILIGHT LUXURY SERIES (4 Variants Based on Theme 4 Aesthetics)
+   Shared base (.theme-twilight-base) + 4 Nano Banana backdrop themes
+   -------------------------------------------------------------------------- */
+.poster-canvas.theme-twilight-base {
+  background: #0D1020;
+  color: #F9F0DF;
+  padding: 34px 54px 32px 54px;
+}
+
+.theme-twilight-base .twilight-bg-art {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.92;
+  z-index: 0;
+}
+
+.poster-canvas.theme-twilight-base::before {
+  background: radial-gradient(circle at 50% 45%, rgba(8, 10, 18, 0.34) 0%, rgba(5, 7, 14, 0.14) 72%, rgba(5, 7, 14, 0.32) 100%);
+  z-index: 1;
+}
+
+.theme-twilight-base .hero-block {
+  padding-top: 4px;
+}
+
+.theme-twilight-base .title-script {
+  font-size: 3.1rem;
+}
+
+html[lang="mr"] .theme-twilight-base .title-script {
+  font-size: 2.55rem;
+}
+
+.theme-twilight-base .person-name {
+  font-size: 1.38rem;
+}
+
+html[lang="mr"] .theme-twilight-base .person-name {
+  font-size: 1.62rem;
+}
+
+.theme-twilight-base .person-parents {
+  font-size: 0.88rem;
+}
+
+.theme-twilight-base .gold-divider {
+  margin: 6px auto;
+}
+
+.theme-twilight-base .shloka-line,
+.theme-twilight-base .title-script,
+.theme-twilight-base .person-name,
+.theme-twilight-base .itinerary-heading,
+.theme-twilight-base .event-title,
+.theme-twilight-base .event-venue,
+.theme-twilight-base .contact-person,
+.theme-twilight-base .hashtag-line {
+  color: #F7DA82;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.68);
+}
+
+.theme-twilight-base .title-eyebrow,
+.theme-twilight-base .title-sub,
+.theme-twilight-base .couple-and,
+.theme-twilight-base .event-date,
+.theme-twilight-base .contacts-heading {
+  color: #DFBE66;
+}
+
+.theme-twilight-base .gold-divider .diamond {
+  color: #DFBE66;
+}
+
+.theme-twilight-base .gold-divider .line {
+  background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+}
+
+.theme-twilight-base .person-parents,
+.theme-twilight-base .event-address,
+.theme-twilight-base .blessing-line {
+  color: #F1E8D8;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.72);
+}
+
+html[lang="en"] .theme-twilight-base .event-address {
+  font-size: 0.51rem;
+  letter-spacing: -0.01em;
+}
+
+.theme-twilight-base .event-tile {
+  padding: 9px 10px;
+  border: 1px solid rgba(212, 175, 55, 0.48);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+.theme-twilight-base .event-tile.highlight {
+  padding: 10px 14px;
+  border: 1.5px solid #F0C75E;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.54), 0 0 14px rgba(212, 175, 55, 0.25);
+}
+
+.theme-twilight-base .event-time {
+  background: rgba(212, 175, 55, 0.18);
+  color: #FFE79C;
+  border: 1px solid rgba(212, 175, 55, 0.38);
+}
+
+.theme-twilight-base .contacts-panel {
+  padding: 7px 11px 8px 11px;
+  margin-bottom: 6px;
+}
+
+.theme-twilight-base .contact-phone {
+  background: linear-gradient(145deg, #D4AF37 0%, #A9821E 100%);
+  color: #1A1214;
+  border-color: #FFE79C;
+}
+
+.theme-twilight-base .tel-icon {
+  color: #14532D;
+}
+
+/* THEME 8: Royal Emerald Velvet & Lotus Courtyard */
+.poster-canvas.theme-twilight-emerald {
+  background-color: #051A14;
+}
+.theme-twilight-emerald .twilight-bg-art {
+  background-image: url('../assets/themes/twilight-emerald.jpg');
+}
+.poster-canvas.theme-twilight-emerald::before {
+  background: radial-gradient(circle at 50% 46%, rgba(4, 24, 18, 0.42) 0%, rgba(3, 18, 13, 0.14) 74%, rgba(3, 18, 13, 0.30) 100%);
+}
+.theme-twilight-emerald .title-script {
+  font-size: 2.8rem;
+}
+html[lang="mr"] .theme-twilight-emerald .title-script {
+  font-size: 2.35rem;
+}
+.theme-twilight-emerald .couple-block {
+  margin-top: 24px;
+}
+.theme-twilight-emerald .gold-divider {
+  margin: 4px auto;
+}
+.theme-twilight-emerald .event-tile,
+.theme-twilight-emerald .contacts-panel {
+  background: rgba(6, 30, 23, 0.84);
+  border-color: rgba(212, 175, 55, 0.48);
+}
+.theme-twilight-emerald .event-tile.highlight {
+  background: linear-gradient(145deg, rgba(13, 56, 42, 0.92) 0%, rgba(7, 36, 27, 0.94) 100%);
+}
+
+/* THEME 9: Velvet Burgundy Rajwada & Chandeliers */
+.poster-canvas.theme-twilight-wine {
+  background-color: #1C040C;
+}
+.theme-twilight-wine .twilight-bg-art {
+  background-image: url('../assets/themes/twilight-wine.jpg');
+}
+.poster-canvas.theme-twilight-wine::before {
+  background: radial-gradient(circle at 50% 46%, rgba(32, 5, 13, 0.36) 0%, rgba(22, 3, 9, 0.12) 74%, rgba(22, 3, 9, 0.28) 100%);
+}
+.theme-twilight-wine .event-tile,
+.theme-twilight-wine .contacts-panel {
+  background: rgba(36, 6, 15, 0.84);
+  border-color: rgba(224, 184, 76, 0.48);
+}
+.theme-twilight-wine .event-tile.highlight {
+  background: linear-gradient(145deg, rgba(78, 12, 31, 0.92) 0%, rgba(45, 7, 19, 0.94) 100%);
+}
+
+/* THEME 10: Starlit Kailash & Sacred Moonlight */
+.poster-canvas.theme-twilight-kailash {
+  background-color: #070D22;
+  padding: 28px 54px 32px 54px;
+}
+.theme-twilight-kailash .twilight-bg-art {
+  background-image: url('../assets/themes/twilight-kailash.jpg');
+}
+.poster-canvas.theme-twilight-kailash::before {
+  background: radial-gradient(circle at 50% 46%, rgba(8, 14, 36, 0.40) 0%, rgba(6, 10, 28, 0.14) 74%, rgba(6, 10, 28, 0.30) 100%);
+}
+.theme-twilight-kailash .event-tile,
+.theme-twilight-kailash .contacts-panel {
+  background: rgba(11, 18, 44, 0.84);
+  border-color: rgba(212, 175, 55, 0.48);
+}
+.theme-twilight-kailash .event-tile.highlight {
+  background: linear-gradient(145deg, rgba(44, 20, 56, 0.90) 0%, rgba(20, 14, 44, 0.92) 100%);
+}
+
+/* THEME 11: Obsidian Plum Mandap & Festive Sparkles */
+.poster-canvas.theme-twilight-peacock {
+  background-color: #12081B;
+}
+.theme-twilight-peacock .twilight-bg-art {
+  background-image: url('../assets/themes/twilight-peacock.jpg');
+}
+.poster-canvas.theme-twilight-peacock::before {
+  background: radial-gradient(circle at 50% 46%, rgba(20, 8, 30, 0.38) 0%, rgba(14, 5, 22, 0.14) 74%, rgba(14, 5, 22, 0.28) 100%);
+}
+.theme-twilight-peacock .event-tile,
+.theme-twilight-peacock .contacts-panel {
+  background: rgba(24, 11, 36, 0.84);
+  border-color: rgba(220, 182, 74, 0.48);
+}
+.theme-twilight-peacock .event-tile.highlight {
+  background: linear-gradient(145deg, rgba(70, 18, 48, 0.92) 0%, rgba(36, 10, 32, 0.94) 100%);
+}
+
+/* --------------------------------------------------------------------------
+   LAGNAPATRIKA VARIANTS (4 Themes Based on Theme 7 Architecture)
+   Inherits .theme-marathi-patrika base typography & overrides colors/bounds
+   -------------------------------------------------------------------------- */
+
+/* THEME 12: Royal Saffron-Marigold & Sindoor Crimson Lagnapatrika */
+.poster-canvas.theme-patrika-kesari {
+  background-color: #7A140E;
+  background-image: url('../assets/themes/patrika-kesari-frame.jpg');
+}
+.theme-patrika-kesari .patrika-banner-badge {
+  left: 13.8%;
+  width: 13.1%;
+  top: 6.8%;
+  height: 8.5%;
+  font-size: 1.04rem;
+}
+html[lang="en"] .theme-patrika-kesari .patrika-banner-badge {
+  font-size: 0.56rem;
+  letter-spacing: 0.03em;
+}
+.theme-patrika-kesari .patrika-scroll-body {
+  top: 218px;
+  bottom: 138px;
+  left: 74px;
+  right: 74px;
+}
+.theme-patrika-kesari .patrika-invocations {
+  max-width: 268px;
+}
+.theme-patrika-kesari .patrika-person-name,
+.theme-patrika-kesari .patrika-family-highlight {
+  color: #9E1810;
+}
+.theme-patrika-kesari .patrika-wedding-heading,
+.theme-patrika-kesari .patrika-section-tag,
+.theme-patrika-kesari .patrika-tel {
+  color: #84140D;
+}
+.theme-patrika-kesari .patrika-conjunction {
+  color: #C26B0E;
+}
+.theme-patrika-kesari .patrika-venue-cartouche {
+  left: 37.4%;
+  width: 26.1%;
+  top: 89.5%;
+  height: 6.6%;
+}
+.theme-patrika-kesari .patrika-venue-name {
+  font-size: 1.08rem;
+}
+html[lang="en"] .theme-patrika-kesari .patrika-venue-name {
+  font-size: 0.76rem;
+}
+
+/* THEME 13: Maharashtrian Paithani Emerald & Zari Gold Lagnapatrika */
+.poster-canvas.theme-patrika-paithani {
+  background-color: #083326;
+  background-image: url('../assets/themes/patrika-paithani-frame.jpg');
+}
+.theme-patrika-paithani .patrika-banner-badge {
+  left: 11.2%;
+  width: 14.2%;
+  top: 7.2%;
+  height: 9.2%;
+  font-size: 1.08rem;
+}
+html[lang="en"] .theme-patrika-paithani .patrika-banner-badge {
+  font-size: 0.58rem;
+  letter-spacing: 0.03em;
+}
+.theme-patrika-paithani .patrika-scroll-body {
+  top: 242px;
+  bottom: 138px;
+  left: 88px;
+  right: 88px;
+}
+.theme-patrika-paithani .patrika-invocations {
+  max-width: 256px;
+}
+.theme-patrika-paithani .patrika-shloka,
+.theme-patrika-paithani .patrika-wedding-heading,
+.theme-patrika-paithani .patrika-section-tag {
+  color: #0B4A37;
+}
+.theme-patrika-paithani .patrika-person-name,
+.theme-patrika-paithani .patrika-family-highlight {
+  color: #8E1230;
+}
+.theme-patrika-paithani .patrika-conjunction {
+  color: #9C721A;
+}
+.theme-patrika-paithani .patrika-tel {
+  color: #0B4A37;
+}
+.theme-patrika-paithani .patrika-venue-cartouche {
+  left: 36.0%;
+  width: 27.8%;
+  top: 88.8%;
+  height: 7.2%;
+}
+.theme-patrika-paithani .patrika-venue-name {
+  font-size: 1.1rem;
+}
+html[lang="en"] .theme-patrika-paithani .patrika-venue-name {
+  font-size: 0.78rem;
+}
+
+/* THEME 14: Peshwai Royal Sapphire-Blue & Antique Gold Lagnapatrika */
+.poster-canvas.theme-patrika-peshwai {
+  background-color: #0A1736;
+  background-image: url('../assets/themes/patrika-peshwai-frame.jpg');
+}
+.theme-patrika-peshwai .patrika-banner-badge {
+  left: 16.4%;
+  width: 11.6%;
+  top: 10.1%;
+  height: 7.0%;
+  font-size: 0.94rem;
+}
+html[lang="en"] .theme-patrika-peshwai .patrika-banner-badge {
+  font-size: 0.50rem;
+  letter-spacing: 0.02em;
+}
+.theme-patrika-peshwai .patrika-scroll-body {
+  top: 252px;
+  bottom: 138px;
+  left: 84px;
+  right: 84px;
+}
+.theme-patrika-peshwai .patrika-invocations {
+  max-width: 244px;
+}
+.theme-patrika-peshwai .patrika-shloka,
+.theme-patrika-peshwai .patrika-wedding-heading,
+.theme-patrika-peshwai .patrika-section-tag,
+.theme-patrika-peshwai .patrika-tel {
+  color: #132959;
+}
+.theme-patrika-peshwai .patrika-person-name,
+.theme-patrika-peshwai .patrika-family-highlight {
+  color: #8A172D;
+}
+.theme-patrika-peshwai .patrika-conjunction {
+  color: #A4761A;
+}
+.theme-patrika-peshwai .patrika-venue-cartouche {
+  left: 38.0%;
+  width: 24.2%;
+  top: 89.3%;
+  height: 6.8%;
+}
+.theme-patrika-peshwai .patrika-venue-name {
+  font-size: 1.06rem;
+}
+html[lang="en"] .theme-patrika-peshwai .patrika-venue-name {
+  font-size: 0.72rem;
+}
+
+/* THEME 15: Carved Sandalwood-Bronze & Deep Rose-Plum Lagnapatrika */
+.poster-canvas.theme-patrika-chandan {
+  background-color: #360E1C;
+  background-image: url('../assets/themes/patrika-chandan-frame.jpg');
+}
+.theme-patrika-chandan .patrika-banner-badge {
+  left: 15.2%;
+  width: 12.6%;
+  top: 9.2%;
+  height: 8.0%;
+  font-size: 1.02rem;
+}
+html[lang="en"] .theme-patrika-chandan .patrika-banner-badge {
+  font-size: 0.55rem;
+  letter-spacing: 0.02em;
+}
+.theme-patrika-chandan .patrika-scroll-body {
+  top: 238px;
+  bottom: 138px;
+  left: 82px;
+  right: 82px;
+}
+.theme-patrika-chandan .patrika-invocations {
+  max-width: 236px;
+}
+.theme-patrika-chandan .patrika-person-name,
+.theme-patrika-chandan .patrika-family-highlight {
+  color: #7B1836;
+}
+.theme-patrika-chandan .patrika-shloka,
+.theme-patrika-chandan .patrika-wedding-heading,
+.theme-patrika-chandan .patrika-section-tag,
+.theme-patrika-chandan .patrika-tel {
+  color: #64142C;
+}
+.theme-patrika-chandan .patrika-conjunction {
+  color: #A36F24;
+}
+.theme-patrika-chandan .patrika-venue-cartouche {
+  left: 36.0%;
+  width: 27.8%;
+  top: 88.8%;
+  height: 7.2%;
+}
+.theme-patrika-chandan .patrika-venue-name {
+  font-size: 1.12rem;
+}
+html[lang="en"] .theme-patrika-chandan .patrika-venue-name {
+  font-size: 0.78rem;
+}
